@@ -1,16 +1,10 @@
 {
-  "updated": "2026-12-23T02:33:47Z",
-  "updated_et": "Dec 22, 2026 9:33 PM ET",
+  "updated": "2026-12-23T10:24:11Z",
+  "updated_et": "Dec 23, 2026 5:24 AM ET",
   "tz": "America/New_York",
   "source": "GoatCounter authenticated API (visits via /stats/hits) \u2014 GitHub Action, hourly",
   "total": 168,
   "daily": [
-    {
-      "date": "2026-12-16",
-      "label": "Dec 16",
-      "n": 0,
-      "partial": false
-    },
     {
       "date": "2026-12-17",
       "label": "Dec 17",
@@ -44,6 +38,12 @@
     {
       "date": "2026-12-22",
       "label": "Dec 22",
+      "n": 0,
+      "partial": false
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Dec 23",
       "n": 0,
       "partial": true
     }
